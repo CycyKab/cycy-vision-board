@@ -133,4 +133,6 @@ m.addEventListener('pointerout',e=>{const b=e.target.closest('.tile');if(b){b.st
 document.addEventListener('click',e=>{if(!e.target.matches('.st.v0')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 for(let i=0;i<22;i++){const s=document.createElement('span');s.className='bit';s.textContent=i%2?'✦':'♥';s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';document.body.append(s);
 const a=Math.random()*6.28,d=60+Math.random()*120;s.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+60}px) rotate(200deg)`,opacity:0}],{duration:1100,easing:'ease-out'}).onfinish=()=>s.remove()}},true)})();
-</script></body></html>
+</script>
+</body>
+</html>
